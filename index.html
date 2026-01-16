@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="ht">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magazen Mwen</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <h1>mesye listerne</h1>
+        <div class="contact-header">
+            <button id="shareContactBtn">
+                <i class="fas fa-share-alt"></i> Pataje Kontak mwen
+            </button>
+            <div class="contact-info" id="contactInfo">
+                <p><i class="fas fa-phone"></i> 005511986637210</p>
+                <p><i class="fas fa-envelope"></i> aristornicson4@gmail.com</p>
+                <button id="copyContactBtn" class="copy-btn">
+                    <i class="far fa-copy"></i> Kopye Kontak
+                </button>
+            </div>
+        </div>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="#"><i class="fas fa-home"></i> Akèy</a></li>
+            <li><a href="#products"><i class="fas fa-shopping-bag"></i> Pwodwi</a></li>
+            <li><a href="#contact"><i class="fas fa-address-book"></i> Kontak</a></li>
+        </ul>
+    </nav>
+    
+    <main>
+        <!-- SEKSYON OFÈ ESPESYAL POU 3 PWODWI -->
+        <div class="bouton-achte3">
+            <h3><i class="fas fa-bolt"></i> Ofè Espesyal: Achte 3 Pwodwi</h3>
+            <div class="pwodwi-seleksyon">
+                <div class="seleksyon">
+                    <label for="pwodwi1">Premye pwodwi:</label>
+                    <select id="pwodwi1">
+                        <option value="manba">manba </option>
+                        <option value="kanel">kanel</option>
+                        <option value="lét">lét</option>
+                        <option value="pafen">pafen</option>
+                    </select>
+                </div>
+                <div class="seleksyon">
+                    <label for="pwodwi2">Dezyèm pwodwi:</label>
+                    <select id="pwodwi2">
+                        <option value="kanel">kanel</option>
+                        <option value="manba">manba</option>
+                        <option value="lét">lét</option>
+                        <option value="pafen">pafen</option>
+                    </select>
+                </div>
+                <div class="seleksyon">
+                    <label for="pwodwi3">Twazyèm pwodwi:</label>
+                    <select id="pwodwi3">
+                        <option value="lét">lét</option>
+                        <option value="kanel">kanel</option>
+                        <option value="manba">manba</option>
+                        <option value="pafen">pafen</option>
+                    </select>
+                </div>
+            </div>
+            <button id="achte3Btn" class="achte3-btn">
+                <i class="fas fa-calculator"></i> Kalkile Total 3 Pwodwi
+            </button>
+            <div id="resultat3Pwodwi" class="resultat-total"></div>
+        </div>
+        
+        <!-- SEKSYON PWODWI YO -->
+        <section id="products">
+            <h2><i class="fas fa-box-open"></i> Pwodwi Nou Yo</h2>
+            
+            <!-- PREMYE PWODWI: LWIL DIRI -->
+            <div class="produit">
+                <img src="C:\Users\Nic\OneDrive\Documentos\20260116_113102.jpg" alt="manba">
+                <div class="produit-content">
+                    <h3>bon manda ayiti</h3>
+                    <p class="description">manba bon pou santew, li fet avek pichtach greye avek sel  . si ou vle sa ki fet avek sik nap fel pou ou tou.</p>
+                    <p class="pri">Pri: <span class="price-value">250gdes</span></p>
+                    <p>ou ka klike sou siy plis la siw bezwen plis ke 1</p>
+                    <!-- KONTWÒL KANTITE AK + AK - -->
+                    <div class="quantity-control">
+                        <button class="quantity-btn minus">
+                            <i class="fas fa-minus"></i>
+                        </button>
+                        <span class="quantity">1</span>
+                        <button class="quantity-btn plus">
+                            <i class="fas fa-plus"></i>
+                        </button>
+                    </div>
+                    
+                    <button class="achte-btn">
+                        <i class="fas fa-cart-plus"></i> Achte
+                    </button>
+                </div>
+            </div>
+            
+            <!-- DEZYÈM PWODWI: LWIL BWA -->
+            <div class="produit">
+                <img src="C:\Users\Nic\OneDrive\Documentos\20260116_113126.jpg" alt="kanel">
+                <div class="produit-content">
+                    <h3>kanel</h3>
+                    <p class="description">bon jan kanel natirel.</p>
+                    <p class="pri">Pri: <span class="price-value">200gdes</span></p>
+                    
+                    <!-- KONTWÒL KANTITE AK + AK - -->
+                    <div class="quantity-control">
+                        <button class="quantity-btn minus">
+                            <i class="fas fa-minus"></i>
+                        </button>
+                        <span class="quantity">1</span>
+                        <button class="quantity-btn plus">
+                            <i class="fas fa-plus"></i>
+                        </button>
+                    </div>
+                    
+                    <button class="achte-btn">
+                        <i class="fas fa-cart-plus"></i> Achte
+                    </button>
+                </div>
+            </div>
+            
+            <!-- TWAZYÈM PWODWI: FWI AMBA -->
+            <div class="produit">
+                <img src="C:\Users\Nic\OneDrive\Documentos\20260116_122358.jpg" alt="lét">
+                <div class="produit-content">
+                    <h3>lét</h3>
+                    <p class="description">lét bon pou santew,sa se bon jan lét béf la.</p>
+                    <p class="pri">Pri: <span class="price-value">150 gdes</span></p>
+                    
+                    <!-- KONTWÒL KANTITE AK + AK - -->
+                    <div class="quantity-control">
+                        <button class="quantity-btn minus">
+                            <i class="fas fa-minus"></i>
+                        </button>
+                        <span class="quantity">1</span>
+                        <button class="quantity-btn plus">
+                            <i class="fas fa-plus"></i>
+                        </button>
+                    </div>
+                    
+                    <button class="achte-btn">
+                        <i class="fas fa-cart-plus"></i> Achte
+                    </button>
+                </div>
+            </div>
+            
+            <!-- KATRIYÈM PWODWI: SERIZO -->
+            <div class="produit">
+                <img src="C:\Users\Nic\OneDrive\Documentos\20260116_122324.jpg" alt="pafen">
+                <div class="produit-content">
+                    <h3>Serizo</h3>
+                    <p class="description">bonjan pafen ki fet avek vetivé.</p>
+                    <p class="pri">Pri: <span class="price-value">1000gdes</span></p>
+                    
+                    <!-- KONTWÒL KANTITE AK + AK - -->
+                    <div class="quantity-control">
+                        <button class="quantity-btn minus">
+                            <i class="fas fa-minus"></i>
+                        </button>
+                        <span class="quantity">1</span>
+                        <button class="quantity-btn plus">
+                            <i class="fas fa-plus"></i>
+                        </button>
+                    </div>
+                    
+                    <button class="achte-btn">
+                        <i class="fas fa-cart-plus"></i> Achte
+                    </button>
+                </div>
+            </div>
+        </section>
+        
+        <!-- SEKSYON PANYE -->
+        <section id="cart">
+            <h3><i class="fas fa-shopping-cart"></i> Panye Mwen</h3>
+            <div id="cartItems"></div>
+            <p id="totalPrice">Total: $0.00</p>
+        </section>
+    </main>
+    
+    <!-- FOOTER AK KONTAK -->
+    <footer id="contact">
+        <div class="footer-content">
+            <h3><i class="fas fa-info-circle"></i> Kontak Nou</h3>
+            <p>Si ou vle yon sit web konsa pou biznis ou, rele nou oswa kontakte nou sou WhatsApp!</p>
+            
+            <div class="contact-buttons">
+                <a href="tel:+5511986637210" class="contact-btn phone">
+                    <i class="fas fa-phone"></i> Rele: 005511986637210
+                </a>
+                <a href="https://wa.me/5511986637210" class="contact-btn whatsapp" target="_blank">
+                    <i class="fab fa-whatsapp"></i> WhatsApp
+                </a>
+                <button id="quickContactBtn" class="contact-btn quick">
+                    <i class="fas fa-share-alt"></i> Pataje Kontak Mwen (1 Klik)
+                </button>
+            </div>
+            
+            <div class="share-modal" id="shareModal">
+                <div class="modal-content">
+                    <h4>Pataje Kontak Magazen Mwen</h4>
+                    <p>Kontak la ap kopye otomatikman. Noumenm, pataje l ak zanmi ou!</p>
+                    <p><strong>Magazen Mwen</strong></p>
+                    <p><i class="fas fa-phone"></i> 005511986637210</p>
+                    <p><i class="fab fa-whatsapp"></i> WhatsApp: 005511986637210</p>
+                    <button id="closeModalBtn">Fèmen</button>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- SCRIPT JAVASCRIPT -->
+    <script>
+        // Fonksyon pou montre/kache kontak
+        document.getElementById('shareContactBtn').addEventListener('click', function() {
+            const contactInfo = document.getElementById('contactInfo');
+            if (contactInfo.style.display === 'block') {
+                contactInfo.style.display = 'none';
+            } else {
+                contactInfo.style.display = 'block';
+            }
+        });
+
+        // Fonksyon pou kopye kontak
+        document.getElementById('copyContactBtn').addEventListener('click', function() {
+            const contactText = `Magazen Mwen\nTelefòn: 005511986637210\nEmail: magazen@example.com\nWhatsApp: 005511986637210`;
+            
+            navigator.clipboard.writeText(contactText).then(() => {
+                alert('Kontak la kopye nan clipboard ou!');
+            }).catch(err => {
+                console.error('Erè lè wap kopye: ', err);
+            });
+        });
+
+        // FONKSYON POU KONTWÒL KANTITE PWODWI YO
+        // Chajman prensipal
+        document.addEventListener('DOMContentLoaded', function() {
+            // Seleksyone tout pwodwi yo
+            const toutPwodwi = document.querySelectorAll('.produit');
+            
+            toutPwodwi.forEach(pwodwi => {
+                // Jwenn bouton + ak -
+                const boutonMoins = pwodwi.querySelector('.minus');
+                const boutonPlus = pwodwi.querySelector('.plus');
+                const kantiteSpan = pwodwi.querySelector('.quantity');
+                const boutonAchte = pwodwi.querySelector('.achte-btn');
+                const priSpan = pwodwi.querySelector('.price-value');
+                const nonPwodwi = pwodwi.querySelector('h3').textContent;
+                
+                // Reyajiste kantite a 1 lè paj la chaje
+                let kantite = 1;
+                kantiteSpan.textContent = kantite;
+                const pri = parseFloat(priSpan.textContent.replace('$', ''));
+                
+                // FONKSYON POU MOINS (-)
+                boutonMoins.addEventListener('click', function() {
+                    if (kantite > 1) {
+                        kantite--;
+                        kantiteSpan.textContent = kantite;
+                        console.log(`${nonPwodwi}: Diminye a ${kantite}`);
+                    } else {
+                        console.log(`${nonPwodwi}: Kantite a pa kapab mwens pase 1`);
+                    }
+                });
+                
+                // FONKSYON POU PLUS (+)
+                boutonPlus.addEventListener('click', function() {
+                    kantite++;
+                    kantiteSpan.textContent = kantite;
+                    console.log(`${nonPwodwi}: Ogmentasyon a ${kantite}`);
+                });
+                
+                // Fonksyon pou achte pwodwi
+                boutonAchte.addEventListener('click', function() {
+                    addToCart(nonPwodwi, pri, kantite);
+                    alert(`Ou ajoute ${kantite} ${nonPwodwi} nan panye ou! Total: $${(pri * kantite).toFixed(2)}`);
+                    
+                    // Reyajiste kantite a 1 apre achte
+                    kantite = 1;
+                    kantiteSpan.textContent = kantite;
+                });
+            });
+        });
+
+        // Fonksyon panye
+        let cart = [];
+        let total = 0;
+
+        function addToCart(name, price, quantity) {
+            // Chèche si pwodwi a deja nan panye
+            const existingItem = cart.find(item => item.name === name);
+            
+            if (existingItem) {
+                existingItem.quantity += quantity;
+                existingItem.total = existingItem.quantity * price;
+            } else {
+                cart.push({
+                    name: name,
+                    price: price,
+                    quantity: quantity,
+                    total: price * quantity
+                });
+            }
+            
+            updateCartDisplay();
+        }
+
+        function updateCartDisplay() {
+            const cartItems = document.getElementById('cartItems');
+            const totalPrice = document.getElementById('totalPrice');
+            
+            // Netwaye panye an
+            cartItems.innerHTML = '';
+            total = 0;
+            
+            // Ajoute chak atik nan panye
+            cart.forEach(item => {
+                total += item.total;
+                
+                const itemDiv = document.createElement('div');
+                itemDiv.className = 'cart-item';
+                itemDiv.innerHTML = `
+                    <p><strong>${item.name}</strong> - $${item.price.toFixed(2)} x ${item.quantity} = $${item.total.toFixed(2)}</p>
+                `;
+                cartItems.appendChild(itemDiv);
+            });
+            
+            // Mete ajou pri total la
+            totalPrice.textContent = `Total: $${total.toFixed(2)}`;
+        }
+
+        // Fonksyon pou kalkile total 3 pwodwi
+        document.getElementById('achte3Btn').addEventListener('click', function() {
+            const pwodwi1 = document.getElementById('pwodwi1').value;
+            const pwodwi2 = document.getElementById('pwodwi2').value;
+            const pwodwi3 = document.getElementById('pwodwi3').value;
+            
+            achte3PwodwiAvekTotal(pwodwi1, pwodwi2, pwodwi3);
+        });
+
+        function achte3PwodwiAvekTotal(pwodwi1, pwodwi2, pwodwi3) {
+            let total3 = 0;
+            const pwodwiSeleksyone = [];
+            
+            // Jwenn tout pwodwi yo
+            const toutPwodwi = document.querySelectorAll('.produit');
+            
+            // Chache pri chak pwodwi
+            [pwodwi1, pwodwi2, pwodwi3].forEach(nom => {
+                toutPwodwi.forEach(pwodwi => {
+                    const non = pwodwi.querySelector('h3').textContent;
+                    
+                    if (non === nom) {
+                        const pri = parseFloat(pwodwi.querySelector('.price-value').textContent.replace('$', ''));
+                        total3 += pri;
+                        pwodwiSeleksyone.push({ non, pri });
+                    }
+                });
+            });
+            
+            // Montre rezilta a
+            const resultatDiv = document.getElementById('resultat3Pwodwi');
+            let html = `<h4>Total 3 Pwodwi Ou Chwazi Yo:</h4>`;
+            
+            pwodwiSeleksyone.forEach(p => {
+                html += `<p>${p.non}: $${p.pri.toFixed(2)}</p>`;
+            });
+            
+            html += `<p style="font-size: 1.2rem; font-weight: bold; color: #e74c3c; margin-top: 10px;">
+                TOTAL: $${total3.toFixed(2)}
+            </p>`;
+            
+            // Bouton pou ajoute 3 pwodwi sa yo nan panye
+            html += `<button id="ajoute3NanPanyeBtn" class="ajoute-panye-btn">
+                <i class="fas fa-cart-plus"></i> Ajoute 3 Pwodwi Sa Yo Nan Panye
+            </button>`;
+            
+            resultatDiv.innerHTML = html;
+            
+            // Ajoute evènman pou bouton ajoute nan panye
+            document.getElementById('ajoute3NanPanyeBtn').addEventListener('click', function() {
+                // Reyinisyalize panye an
+                cart = [];
+                
+                // Ajoute 3 pwodwi yo nan panye
+                pwodwiSeleksyone.forEach(p => {
+                    addToCart(p.non, p.pri, 1);
+                });
+                
+                alert(`Ou ajoute 3 pwodwi yo nan panye ou! Total: $${total3.toFixed(2)}`);
+            });
+        }
+
+        // Fonksyon pou pataje kontak ak yon sèl klik
+        document.getElementById('quickContactBtn').addEventListener('click', function() {
+            const contactText = `Magazen Mwen\nTelefòn: 005511986637210\nWhatsApp: 005511986637210\nVini wè pwodwi nou yo!`;
+            
+            navigator.clipboard.writeText(contactText).then(() => {
+                // Montre modal la
+                document.getElementById('shareModal').style.display = 'flex';
+                
+                // Osi byen, eseye pataje l si API a disponib
+                if (navigator.share) {
+                    navigator.share({
+                        title: 'Kontak Magazen Mwen',
+                        text: contactText,
+                        url: window.location.href
+                    });
+                }
+            }).catch(err => {
+                console.error('Erè lè wap kopye: ', err);
+            });
+        });
+
+        // Fèmen modal la
+        document.getElementById('closeModalBtn').addEventListener('click', function() {
+            document.getElementById('shareModal').style.display = 'none';
+        });
+
+        // Fèmen modal la lè w klike deyò
+        window.addEventListener('click', function(event) {
+            const modal = document.getElementById('shareModal');
+            if (event.target === modal) {
+                modal.style.display = 'none';
+            }
+        });
+    </script>
+</body>
+</html>
